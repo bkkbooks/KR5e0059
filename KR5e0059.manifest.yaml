@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR5e0059/v1
+canonical_location: https://kanripo.org/bkk/KR5e0059/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 馬自然金丹口訣
+  identifiers:
+    alt_id:
+    - DZ1157
+  date: '2015-08-29 02:11:13.861725'
+  source:
+    repository: kanripo
+    path: KR5e0059
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5e0059_000.yaml, hash: 'sha256:9ca58b5c579a75c698f55fe036b01975fc762e2be0584772d487b7722e6c8797'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5e0059_000.markers.yaml, hash: 'sha256:f7415f6d77cd44defeecf3e973dea6fe522c6d93a48bf5f172650214eca39e2c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5e0059_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 685
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:3f8b14a264b645f3b3bee94c640a7c3f3e72465a47aa770813f5c506ed0e1e5b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
